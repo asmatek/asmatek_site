@@ -22,12 +22,12 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # See https://docs.djangoproject.com/en/3.0/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = '=wc2k(!+*jrl6$kidoy1m+l$-b^vinyk82azpx&5w_-f=0ptp_'
+SECRET_KEY = os.environ.get('SECRET_KEY', '=wc2k(!+*jrl6$kidoy1m+l$-b^vinyk82azpx&5w_-f=0ptp_')
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['asma-tek.com', 'www.asma-tek.com', 'herokuapp.com']
+ALLOWED_HOSTS = ['asma-tek.com', 'www.asma-tek.com', '.onrender.com', 'herokuapp.com']
 
 
 # Application definition
@@ -127,6 +127,22 @@ STATICFILES_DIRS = [
 ]
 
 STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+
+# The website itself: the pages in /site are served at the root of the domain
+# (/, /brands.html, /brands/nov.html, /img/..., /assets/..., /sitemap.xml).
+WHITENOISE_ROOT = os.path.join(BASE_DIR, 'site')
+WHITENOISE_INDEX_FILE = True
+
+# Quote requests from the website form (website/views.py). Set these on Render, never in the code:
+#   EMAIL_HOST, EMAIL_PORT, EMAIL_HOST_USER, EMAIL_HOST_PASSWORD  to email each request
+#   SUPABASE_URL, SUPABASE_KEY                                     to save each request in Supabase
+EMAIL_HOST = os.environ.get('EMAIL_HOST', '')
+EMAIL_PORT = int(os.environ.get('EMAIL_PORT', '587'))
+EMAIL_HOST_USER = os.environ.get('EMAIL_HOST_USER', '')
+EMAIL_HOST_PASSWORD = os.environ.get('EMAIL_HOST_PASSWORD', '')
+EMAIL_USE_TLS = os.environ.get('EMAIL_USE_TLS', 'TRUE') == 'TRUE'
+DEFAULT_FROM_EMAIL = os.environ.get('DEFAULT_FROM_EMAIL', 'sales@asma-tek.com')
+QUOTE_TO_EMAIL = os.environ.get('QUOTE_TO_EMAIL', 'sales@asma-tek.com')
 
 
 # SSL and security settings
