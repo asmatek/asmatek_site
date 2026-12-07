@@ -294,7 +294,14 @@ function forms() {
       const wait = setTimeout(() => say(form.dataset.sending || 'Sending'), 300);
       if (button) { button.disabled = true; button.setAttribute('aria-busy', 'true'); }
       try {
-        const res = await fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+        // data-key: a Supabase table's REST address and its publishable key; the row goes in as JSON
+        const key = form.dataset.key || '';
+        const data = new FormData(form);
+        const bot = data.get('website'); data.delete('website');
+        const res = bot ? { ok: true } : key
+          ? await fetch(endpoint, { method: 'POST', body: JSON.stringify(Object.fromEntries(data)),
+              headers: { apikey: key, 'Content-Type': 'application/json', Prefer: 'return=minimal', ...(key.startsWith('sb_') ? {} : { Authorization: 'Bearer ' + key }) } })
+          : await fetch(endpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
         if (!res.ok) throw new Error(String(res.status));
         clearTimeout(wait); form.reset(); say(form.dataset.sent || 'Sent.');
       } catch {
