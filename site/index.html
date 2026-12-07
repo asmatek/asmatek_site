@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="pill" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASMATEK: oilfield equipment and parts procurement company</title>
+<meta name="description" content="ASMATEK LLC sources drilling rig equipment, valves, compressor and engine parts, instruments, tubulars and lubricants from any brand, including NOV, Cameron, Caterpillar and Ariel, and ships worldwide.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ASMATEK: oilfield equipment and parts procurement company">
+<meta property="og:description" content="Rig equipment, valves, compressor parts, instruments and tubulars from any brand, shipped worldwide.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://asma-tek.com/">
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wdth,wght@85..100,400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #0b0b0c; --p-surface: #161618; --p-ink: #f1ede6; --p-muted: #a19b92;
+  --p-accent: #2ec4b6; --p-accent-ink: #0b0b0c; --p-action: #f1ede6; --p-action-ink: #0b0b0c;
+  --p-inv-bg: #f1ede6; --p-inv-surface: #dedbd4; --p-inv-ink: #0b0b0c; --p-inv-muted: #575654;
+  --p-inv-accent: #0f7f76; --p-inv-accent-ink: #f1ede6; --p-inv-action: #0b0b0c; --p-inv-action-ink: #f1ede6;
+  --font-display: "IBM Plex Sans", system-ui, sans-serif;
+  --font-text: "IBM Plex Sans", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.025em;
+  --display-tracking-xl: -0.035em;
+  --ly-scale: 0.98;
+}
+</style>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<style>
+/* VOICE plain and technical, a buyer's tone. IDEA a night shift on the rig, read off a spec sheet:
+   dark ground, condensed capitals, mono labels, signal-teal light. PICTURE the real part beside every word.
+   COLOUR near-black, warm white ink, one teal accent. TYPE IBM Plex Sans (condensed for display) and Plex Mono.
+   LAYOUT full-bleed hero that settles into a frame, a giant statement, a field of parts, a service index. */
+.disp { font-stretch: 85%; font-weight: 600; text-transform: uppercase; letter-spacing: -0.005em; line-height: .95; }
+.mono { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--p-muted); margin: 0; }
+h2.disp { font-size: clamp(34px, 4.4vw, 64px); }
+
+/* hero: edge to edge, the name huge at the top, tags at the corners, clock at the foot (eclipse.space) */
+.hero--photo.hx { background: #050505; }
+.hero--photo.hx::after { content: ""; position: absolute; inset: 0; z-index: 0; background: linear-gradient(180deg, rgb(5 5 5 / .6) 0%, rgb(5 5 5 / .05) 40%, rgb(5 5 5 / .2) 62%, rgb(5 5 5 / .88) 100%); pointer-events: none; }
+.hx > .wrap { position: relative; z-index: 1; }
+.hx .hero-text { display: grid !important; grid-template-rows: auto 1fr auto; height: 100%; }
+.hx h1 { font-stretch: 85%; font-weight: 600; text-transform: uppercase; font-size: clamp(52px, 8.4vw, 132px); line-height: .9; letter-spacing: -0.01em; max-width: 16ch; margin: 0; color: #fff; }
+.hx__tags { display: flex; justify-content: space-between; margin-top: var(--s-4); color: rgb(255 255 255 / .7); }
+.hx .hx__foot { grid-row: 3; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); align-items: end; }
+.hx__clock { grid-column: 1 / span 3; display: flex; align-items: center; gap: 10px; color: rgb(255 255 255 / .8); }
+.hx__dot { width: 7px; height: 7px; border-radius: 50%; background: var(--p-accent); }
+.hx .hero__lead { grid-column: 5 / span 4; margin: 0; color: rgb(255 255 255 / .86); font-size: var(--t-body); }
+.hx .hx__foot > .btn-row { grid-column: 9 / -1; justify-content: flex-end; }
+@supports (animation-timeline: scroll()) {
+  @media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+    .hx .hero__bg { animation: hx-settle linear both; animation-timeline: scroll(root); animation-range: 0 90vh; }
+    @keyframes hx-settle { to { clip-path: inset(5% 3% 0 3% round 24px); } }
+  }
+}
+/* the hero words fade and lift away as the page scrolls (eclipse.space) */
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  .hx > .wrap { opacity: var(--hx-o, 1); transform: translateY(var(--hx-y, 0)); }
+}
+@supports (animation-timeline: scroll()) {
+  @media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+    .hx > .wrap { animation: hx-fade linear both; animation-timeline: scroll(root); animation-range: 4vh 58vh; }
+    @keyframes hx-fade { to { opacity: 0; transform: translateY(-7vh); filter: blur(4px); } }
+  }
+}
+@media (max-width: 1023px) {
+  .hx::after { display: none; }
+  .hx h1 { color: var(--p-ink); font-size: clamp(36px, 9.6vw, 72px); }
+  .hx__tags { display: none; }
+  .hx .hx__foot { grid-template-columns: minmax(0, 1fr); row-gap: var(--s-3); margin-top: var(--s-4); }
+  .hx__clock, .hx .hero__lead, .hx .hx__foot > .btn-row { grid-column: 1 / -1; justify-content: flex-start; }
+  .hx__clock, .hx .hero__lead { color: var(--p-ink); }
+}
+
+/* the giant statement, lit word by word */
+#promise .mo-wh__text { font-size: clamp(40px, 6.6vw, 104px); line-height: .92; max-width: 16ch; margin: 0; }
+#promise > .wrap { display: grid; gap: clamp(40px, 5vw, 72px); }
+/* a wide rig photograph that opens out as it scrolls in, brand names running along its foot */
+#promise .band { position: relative; height: clamp(220px, 30vh, 320px); border-radius: 16px; overflow: hidden; background: #111; }
+#promise .band__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 86%; filter: saturate(.85); }
+#promise .band::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(11 11 12 / 0) 45%, rgb(11 11 12 / .85) 100%); pointer-events: none; }
+#promise .band__run { position: absolute; left: 0; right: 0; bottom: 18px; z-index: 1; overflow: hidden; }
+#promise .band__track { display: flex; width: max-content; gap: 28px; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: rgb(255 255 255 / .86); white-space: nowrap; animation: band-run 60s linear infinite; }
+#promise .band__track span::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 28px; border-radius: 50%; background: var(--p-accent); vertical-align: middle; }
+@keyframes band-run { to { transform: translateX(-50%); } }
+#promise .band:hover .band__track { animation-play-state: paused; }
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    #promise .band { animation: band-open linear both; animation-timeline: view(); animation-range: entry 0% cover 45%; }
+    @keyframes band-open { from { clip-path: inset(0 22% 0 22% round 16px); } to { clip-path: inset(0 0 0 0 round 16px); } }
+    #promise .band__img { animation: band-zoom linear both; animation-timeline: view(); animation-range: entry 0% exit 100%; }
+    @keyframes band-zoom { from { transform: scale(1.12); } to { transform: scale(1); } }
+  }
+}
+@media (prefers-reduced-motion: reduce) { #promise .band__track { animation: none; } }
+@media (max-width: 767px) { #promise .band { height: 200px; } #promise .band__track { font-size: 11.5px; } }
+
+/* a field of parts round one photograph */
+#parts .field { position: relative; height: 500px; }
+#parts .field__bg { position: absolute; left: 31%; right: 31%; top: 0; bottom: 0; border-radius: var(--r-card, 16px); overflow: hidden; }
+#parts .field__bg img { width: 100%; height: 100%; object-fit: cover; filter: blur(3px) brightness(.7) saturate(.9); transform: scale(1.04); }
+#parts .tile { position: absolute; z-index: 1; width: 150px; display: grid; gap: 12px; text-decoration: none; color: var(--p-ink); }
+#parts .tile img { width: 150px; height: 110px; object-fit: cover; border-radius: 10px; box-shadow: 0 10px 30px rgb(0 0 0 / .45); transition: transform .3s ease; }
+#parts .tile span { position: relative; z-index: 2; justify-self: start; padding: 2px 0; border-radius: 2px; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 11.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--p-muted);
+  background: rgb(11 11 12 / .82); box-shadow: -6px 0 0 rgb(11 11 12 / .82), 6px 0 0 rgb(11 11 12 / .82); }
+#parts .tile:hover, #parts .tile:focus-visible { z-index: 5; }
+#parts .tile:hover img, #parts .tile:focus-visible img { transform: translateY(-2px) scale(1.03); }
+#parts .tile:hover span, #parts .tile--on span { color: var(--p-ink); }
+@media (max-width: 1023px) {
+  #parts .field { height: auto; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: var(--s-5) var(--gutter); }
+  #parts .tile { grid-column: auto / span 4; position: static; width: auto; }
+  #parts .field__bg { display: none; }
+  #parts .tile img { width: 100%; height: auto; aspect-ratio: 4 / 3; }
+}
+@media (max-width: 639px) { #parts .tile span { font-size: 10px; } }
+
+/* the service index (unitedcarriers.com/services): a list on the left, the chosen line on the right */
+.ix { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); align-items: start; }
+.ix__list { grid-column: 1 / span 4; display: grid; gap: var(--s-5); }
+.ix__group { display: grid; gap: 2px; }
+.ix__group .mono { margin-bottom: var(--s-2); }
+.ix__tab { all: unset; box-sizing: border-box; cursor: pointer; display: flex; align-items: center; min-height: 40px; padding: 0 12px; border-radius: 6px;
+  font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--p-muted); transition: background .2s ease, color .2s ease; }
+.ix__tab:hover { color: var(--p-ink); background: rgb(255 255 255 / .05); }
+.ix__tab[aria-selected="true"] { color: #0b0b0c; background: var(--p-ink); }
+.ix__tab:focus-visible { outline: 2px solid var(--p-accent); outline-offset: 2px; }
+.ix__panel { grid-column: 5 / -1; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); column-gap: var(--gutter); row-gap: var(--s-4); }
+.ix__panel[hidden] { display: none; }
+.ix__panel > img { grid-column: 1 / span 4; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--r-card, 16px); }
+.ix__body { grid-column: 5 / -1; display: grid; gap: var(--s-4); align-content: start; }
+.ix__body h3 { font-stretch: 85%; font-weight: 600; text-transform: uppercase; font-size: clamp(28px, 2.8vw, 40px); line-height: .95; margin: 0; }
+.ix__body .tag { font-weight: 500; margin: 0; }
+.ix__body p { margin: 0; }
+.ix__body ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: var(--t-small); }
+.ix__body .btn-row { margin-top: var(--s-3); }
+.js .ix__panel:not(.is-on) { display: none; }
+@media (max-width: 1023px) {
+  .ix__list { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr); gap: var(--s-4); margin-bottom: var(--s-6); }
+  .ix__group { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); }
+  .ix__group .mono { grid-column: 1 / -1; }
+  #supply { --hm: 2; }
+  .ix__panel { grid-column: 1 / -1; grid-template-columns: minmax(0, 1fr); }
+  .ix__panel > img, .ix__body { grid-column: 1 / -1; }
+  .ix__panel > img { aspect-ratio: 16 / 9; }
+}
+
+
+/* what you get, numbered (eclipse.space) */
+.why { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gutter); }
+.why__item { display: grid; gap: var(--s-3); align-content: start; padding: var(--s-6); border-radius: var(--r-card, 16px); background: var(--p-surface); border: 1px solid rgb(255 255 255 / .08); min-height: 270px; }
+.why__item h3 { font: 500 var(--t-lead)/1.3 var(--font-text); margin: 0; }
+.why__item p { margin: 0; color: var(--p-muted); }
+@media (max-width: 639px) { .why { grid-template-columns: minmax(0, 1fr); } .why__item { min-height: 0; padding: var(--s-5); } }
+
+/* reach: the dotted globe beside the line */
+.reach { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); align-items: center; min-height: 620px; }
+.reach__globe { grid-column: 1 / span 7; position: relative; isolation: isolate; height: 620px; border-radius: var(--r-card, 16px); overflow: hidden; background: var(--p-surface);
+  --fx-bg: var(--p-surface); --fx-surface: var(--p-surface); --fx-ink: var(--p-ink); --fx-muted: var(--p-muted); --fx-accent: var(--p-accent); --fx-accent-ink: #0b0b0c; }
+.reach__text { grid-column: 9 / -1; }
+.reach__text h2.disp { font-size: clamp(32px, 3.4vw, 52px); overflow-wrap: normal; hyphens: manual; }
+@media (max-width: 1023px) { .reach { grid-template-columns: minmax(0, 1fr); min-height: 0; row-gap: var(--s-6); } .reach__globe { grid-column: 1; height: 560px; } .reach__text { grid-column: 1; } }
+@media (max-width: 639px) { .reach__globe { height: 260px; } }
+
+/* the brand wall */
+#brands .wall { font-size: clamp(20px, 1.9vw, 28px); line-height: 1.5; letter-spacing: -0.01em; margin: 0; max-width: none; }
+#brands .wall a { color: var(--p-muted); text-decoration: none; background-image: none; margin-right: .55em; white-space: nowrap; transition: color .2s ease; }
+#brands .wall a:hover, #brands .wall a:focus-visible { color: var(--p-ink); }
+@media (max-width: 639px) { #brands { --hm: 2; } #brands .wall { font-size: 20px; } }
+
+#quote .frame { aspect-ratio: 4 / 3; }
+#quote .form { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 1023px) { #quote .frame { aspect-ratio: 16 / 9; } #quote { --hm: 2; --h: 2; } }
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"ASMATEK LLC","url":"https://asma-tek.com/","email":"sales@asma-tek.com","foundingDate":"2016","description":"Procurement of oilfield equipment and replacement parts from any brand, shipped worldwide.","knowsAbout":["ABB","ABB Baldor-Reliance","Baldor","Accusize","Agilent","Allen-Bradley","Allison Transmission","Altronic","AMETEK","Anton Paar","Ariel","Atlas Copco","Baker Hughes","Bently Nevada","Bestolife","Cameron","Castrol","Caterpillar","Chevron","Crane","Cummins","Detroit Diesel","Dixon","Eaton","Emerson","Endress+Hauser","Enerpac","Flowserve","Fluke","Forum Energy Technologies","FW Murphy","Gates","GD Energy Products","Gardner Denver","Grant Prideco","HMH Hydril","Hydril Pressure Control","Honeywell","Hunting","HYTORC","Ingersoll Rand","INNIO Waukesha","GE Waukesha","Jet-Lube","Kendex","Kimray","Kito Crosby","The Crosby Group","Klüber","Koehler","LAUDA","Liquid O-Ring","Lubriplate","Lufkin","MacDermid","Megger","Mercer Valve","Metrix","Metrohm","Mettler Toledo","Mobil","Norbar","NOV","NSL","Oteco","Parker","Protego","Rotork","Schneider Electric","Sealweld","Shell","Siemens","SKF","Solar Turbines","SPM Oil & Gas","Weir SPM","Swagelok","TechnipFMC","Tenaris","Thermo Fisher Scientific","Twin Disc","Vallourec","Velan","VICI Valco","Victaulic","Viking Pump","Weatherford","WEG","WIKA","Yokogawa","YP Racing"]}
+</script>
+</head>
+<body>
+<!-- type: service (oilfield equipment and parts procurement)
+     deal: the client's references set the look (navbar.gallery Integrated Biosciences, supahero bychudy, in-cognita-corp.com,
+     superconscious.io): hero photo, nav pill, close-type, footer-dark, buttons pill, mark: the client's logo;
+     palette: the client's dark direction, near-black with warm white ink and one signal-teal accent; type plex
+     moments: word-highlight in #promise (the one promise, lit word by word) -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2090.7 295.9" aria-hidden="true" class="logo"><g fill="currentColor"><g transform="translate(-240.49,511.50) scale(0.04354,-0.04354)"><path d="M9236 10627 c-225 -617 -411 -1125 -415 -1129 -3 -4 -190 499 -415 1118 -226 618 -413 1121 -417 1117 -9 -9 -1629 -4456 -1637 -4490 l-4 -23 2471 0 c1359 0 2471 4 2471 8 0 4 -65 185 -144 402 -79 217 -448 1232 -821 2255 -372 1023 -678 1861 -679 1862 -1 1 -185 -503 -410 -1120z m553 -787 l131 -365 -317 -870 -318 -870 -272 -3 c-150 -1 -273 1 -273 5 0 25 905 2491 910 2481 4 -7 66 -177 139 -378z m-1519 -369 l273 -750 -180 -493 -181 -493 -546 -3 c-433 -2 -546 0 -546 10 0 19 894 2478 901 2478 3 0 128 -337 279 -749z m2104 -1238 c92 -255 170 -472 173 -483 5 -20 0 -20 -352 -20 -281 0 -356 3 -353 13 73 212 354 965 358 960 4 -5 82 -216 174 -470z"/><path d="M6061 6448 c-125 -336 -542 -1491 -538 -1494 2 -2 1487 -3 3299 -2 l3296 3 -234 645 c-128 355 -252 696 -275 758 l-41 112 -274 0 c-151 0 -274 -3 -274 -6 0 -5 231 -646 267 -741 4 -10 -109 -13 -545 -13 -514 0 -550 1 -557 18 -4 9 -60 165 -126 345 -65 180 -126 344 -134 363 l-14 34 -270 0 c-210 0 -271 -3 -271 -12 0 -7 60 -177 133 -378 l133 -365 -814 -3 c-449 -1 -817 -1 -818 1 -2 1 58 169 131 372 74 203 135 373 135 377 0 4 -123 8 -274 8 l-273 0 -138 -380 -138 -380 -549 0 c-301 0 -548 3 -548 6 0 5 231 646 267 742 4 9 -54 12 -271 12 l-276 0 -9 -22z"/></g><g transform="translate(340.74,380.91) scale(0.1,-0.1)"><path d="M3570 3063 c-368 -26 -579 -86 -700 -199 -161 -151 -171 -456 -19 -604 133 -129 307 -169 864 -200 295 -16 381 -28 446 -61 73 -37 75 -135 4 -179 -77 -48 -150 -55 -580 -55 -347 0 -761 15 -832 31 -22 4 -23 2 -23 -71 0 -62 3 -75 16 -75 9 0 107 -9 217 -20 798 -78 1408 -41 1679 102 170 90 259 274 229 475 -32 218 -192 324 -556 368 -66 8 -239 22 -385 30 -318 19 -412 30 -466 56 -48 23 -70 63 -60 111 20 101 139 128 566 128 230 0 363 -6 663 -26 l97 -7 0 72 c0 39 -3 71 -7 71 -5 0 -87 9 -183 20 -309 34 -743 49 -970 33z"/><path d="M640 2413 c-222 -351 -428 -675 -457 -720 l-53 -83 99 0 99 0 107 170 107 170 526 0 527 0 110 -170 110 -169 402 -1 402 0 -269 408 c-148 224 -361 547 -473 717 l-205 310 -314 3 -314 2 -404 -637z m638 16 c111 -168 202 -308 202 -312 0 -4 -187 -7 -415 -7 -228 0 -415 2 -415 5 0 3 91 150 202 326 155 245 204 317 213 307 6 -7 102 -151 213 -319z"/><path d="M5160 2330 l0 -720 90 0 90 0 0 562 c0 449 3 560 13 550 6 -7 185 -259 397 -560 l386 -547 210 -3 210 -2 379 550 c208 303 382 553 387 556 4 3 8 -245 8 -550 l0 -556 365 0 365 0 0 720 0 720 -367 0 -368 -1 -338 -489 c-186 -270 -342 -488 -346 -486 -4 3 -160 223 -346 490 l-339 486 -398 0 -398 0 0 -720z"/><path d="M8740 2413 c-222 -351 -428 -675 -457 -720 l-53 -83 99 0 99 0 107 170 107 170 526 0 527 0 110 -170 110 -169 402 -1 402 0 -269 408 c-148 224 -361 547 -473 717 l-205 310 -314 3 -314 2 -404 -637z m638 16 c111 -168 202 -308 202 -312 0 -4 -187 -7 -415 -7 -228 0 -415 2 -415 5 0 3 91 150 202 326 155 245 204 317 213 307 6 -7 102 -151 213 -319z"/><path d="M10520 2970 l0 -80 385 0 385 0 0 -640 0 -640 365 0 365 0 0 640 0 640 385 0 385 0 0 80 0 80 -1135 0 -1135 0 0 -80z"/><path d="M12990 2330 l0 -720 970 0 970 0 0 80 0 80 -605 0 -605 0 0 250 0 250 535 0 535 0 0 80 0 80 -535 0 -535 0 0 230 0 230 605 0 605 0 0 80 0 80 -970 0 -970 0 0 -720z"/><path d="M15200 2330 l0 -720 360 0 360 0 0 233 0 234 90 56 89 56 273 -289 273 -290 428 0 c235 0 427 2 427 5 0 2 -193 208 -430 456 -236 249 -427 455 -425 460 3 4 185 121 406 261 l401 253 -170 3 -170 2 -593 -375 -594 -376 -3 375 -2 376 -360 0 -360 0 0 -720z"/></g></g></svg><span class="sr-only">ASMATEK</span></a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#supply">Supply</a></div>
+      <div class="nav__item">
+        <a class="nav__link" href="brands.html">Brands <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-3">
+              <p class="t-label">Rig equipment</p>
+              <a href="brands/forum.html">Forum Energy Technologies<span>Mud pump expendables</span></a>
+              <a href="brands/gardner-denver.html">GD Energy Products (Gardner Denver)<span>Drilling, well service and frac pump fluid end parts</span></a>
+              <a href="brands/lufkin.html">Lufkin<span>Pumping unit parts</span></a>
+              <a href="brands/nov.html">NOV<span>Mud pump fluid end parts: liners, pistons, valves and seats</span></a>
+              <p class="t-label">Valves and pressure control</p>
+              <a href="brands/baker-hughes.html">Baker Hughes<span>Masoneilan control valves</span></a>
+              <a href="brands/cameron.html">Cameron<span>Gate valves and valve repair kits</span></a>
+              <a href="brands/crane.html">Crane<span>Gate, globe and check valves</span></a>
+              <a href="brands/flowserve.html">Flowserve<span>Centrifugal pump parts</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Compression and power</p>
+              <a href="brands/allison-transmission.html">Allison Transmission<span>Transmission parts for well service units</span></a>
+              <a href="brands/altronic.html">Altronic<span>Engine ignition systems</span></a>
+              <a href="brands/ariel.html">Ariel<span>Reciprocating compressor packing and rings</span></a>
+              <a href="brands/atlas-copco.html">Atlas Copco<span>Air compressor parts and service kits</span></a>
+              <p class="t-label">Tubulars</p>
+              <a href="brands/grant-prideco.html">Grant Prideco<span>Drill pipe</span></a>
+              <a href="brands/hunting.html">Hunting<span>Premium connections</span></a>
+              <a href="brands/tenaris.html">Tenaris<span>Casing and tubing</span></a>
+              <a href="brands/vallourec.html">Vallourec<span>Casing and tubing</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Instruments and electrical</p>
+              <a href="brands/abb.html">ABB<span>Low voltage drives</span></a>
+              <a href="brands/baldor.html">ABB Baldor-Reliance (Baldor)<span>Industrial electric motors</span></a>
+              <a href="brands/allen-bradley.html">Allen-Bradley<span>ControlLogix and CompactLogix PLC modules</span></a>
+              <a href="brands/ametek.html">AMETEK<span>Process and gas analyzers</span></a>
+              <p class="t-label">Tools and hose</p>
+              <a href="brands/accusize.html">Accusize<span>Lathe and mill tooling</span></a>
+              <a href="brands/dixon.html">Dixon<span>Hose couplings and fittings</span></a>
+              <a href="brands/enerpac.html">Enerpac<span>Hydraulic cylinders and jacks</span></a>
+              <a href="brands/gates.html">Gates<span>Hydraulic hose and couplings</span></a>
+            </div>
+            <div class="menu-col span-3">
+              <p class="t-label">Lubricants and compounds</p>
+              <a href="brands/bestolife.html">Bestolife<span>Thread compounds for drilling and production</span></a>
+              <a href="brands/castrol.html">Castrol<span>Engine and motor oils</span></a>
+              <a href="brands/chevron.html">Chevron<span>Delo engine oils</span></a>
+              <a href="brands/jet-lube.html">Jet-Lube<span>Drill collar and tool joint compounds</span></a>
+              <p class="t-label">Lab and testing</p>
+              <a href="brands/agilent.html">Agilent<span>Gas chromatography parts and columns</span></a>
+              <a href="brands/anton-paar.html">Anton Paar<span>Density and viscosity meters</span></a>
+              <a href="brands/koehler.html">Koehler<span>Petroleum testing instruments</span></a>
+              <a href="brands/lauda.html">LAUDA<span>Heating and cooling circulators</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="nav__item"><a class="nav__link" href="#questions">Questions</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#quote">Request a quote</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--photo hx" data-enter data-box="none" data-tone="dark" data-calm="top" aria-labelledby="hero-h">
+    <img class="hero__bg" src="img/hero.webp" srcset="img/hero-800.webp 800w, img/hero.webp 1920w" sizes="100vw" width="1920" height="1387" alt="An offshore drilling rig lit up at dusk in a harbor, between port cranes" style="--ly-pos: 50% 55%; --ly-pos-phone: 45% 55%" fetchpriority="high" data-source="library" data-subject="offshore drilling rig at dusk">
+    <div class="wrap"><div class="hero-text">
+      <div class="hx__top">
+        <h1 id="hero-h">Oilfield procurement company</h1>
+        <div class="hx__tags mono" aria-hidden="true"><span>Sourced by us</span><span>Run by you</span></div>
+      </div>
+      <div class="hx__foot">
+        <p class="hx__clock mono"><span class="hx__dot" aria-hidden="true"></span>Your local time <time data-clock>--:--</time></p>
+        <p class="hero__lead">Rig equipment, valves, compressor and engine parts, instruments and tubulars from any brand, sourced by one team since 2016 and shipped to operators worldwide.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#supply">See what we supply</a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section statement" id="promise" data-moment="word-highlight" aria-label="What ASMATEK does">
+    <div class="wrap">
+      <p class="mo-wh__text disp">For anyone with a rig to run. ASMATEK sources the parts. <strong>You keep it running.</strong></p>
+      <div class="band">
+        <img class="band__img" src="img/rig.webp" width="1200" height="800" alt="A drilling rig at sunset with a service truck at its base" loading="lazy" data-source="library" data-subject="drilling rig">
+        <div class="band__run" aria-hidden="true"><div class="band__track"><span>ABB</span><span>ABB Baldor-Reliance</span><span>Accusize</span><span>Agilent</span><span>Allen-Bradley</span><span>Allison Transmission</span><span>Altronic</span><span>AMETEK</span><span>Anton Paar</span><span>Ariel</span><span>Atlas Copco</span><span>Baker Hughes</span><span>Bently Nevada</span><span>Bestolife</span><span>Cameron</span><span>Castrol</span><span>Caterpillar</span><span>Chevron</span><span>Crane</span><span>Cummins</span><span>Detroit Diesel</span><span>Dixon</span><span>Eaton</span><span>Emerson</span><span>Endress+Hauser</span><span>Enerpac</span><span>Flowserve</span><span>Fluke</span><span>Forum Energy Technologies</span><span>FW Murphy</span><span>Gates</span><span>GD Energy Products</span><span>Grant Prideco</span><span>HMH Hydril</span><span>Honeywell</span><span>Hunting</span><span>HYTORC</span><span>Ingersoll Rand</span><span>INNIO Waukesha</span><span>Jet-Lube</span><span>Kendex</span><span>Kimray</span><span>Kito Crosby</span><span>Klüber</span><span>Koehler</span><span>LAUDA</span><span>Liquid O-Ring</span><span>Lubriplate</span><span>Lufkin</span><span>MacDermid</span><span>Megger</span><span>Mercer Valve</span><span>Metrix</span><span>Metrohm</span><span>Mettler Toledo</span><span>Mobil</span><span>Norbar</span><span>NOV</span><span>NSL</span><span>Oteco</span><span>Parker</span><span>Protego</span><span>Rotork</span><span>Schneider Electric</span><span>Sealweld</span><span>Shell</span><span>Siemens</span><span>SKF</span><span>Solar Turbines</span><span>SPM Oil &amp; Gas</span><span>Swagelok</span><span>TechnipFMC</span><span>Tenaris</span><span>Thermo Fisher Scientific</span><span>Twin Disc</span><span>Vallourec</span><span>Velan</span><span>VICI Valco</span><span>Victaulic</span><span>Viking Pump</span><span>Weatherford</span><span>WEG</span><span>WIKA</span><span>Yokogawa</span><span>YP Racing</span><span>ABB</span><span>ABB Baldor-Reliance</span><span>Accusize</span><span>Agilent</span><span>Allen-Bradley</span><span>Allison Transmission</span><span>Altronic</span><span>AMETEK</span><span>Anton Paar</span><span>Ariel</span><span>Atlas Copco</span><span>Baker Hughes</span><span>Bently Nevada</span><span>Bestolife</span><span>Cameron</span><span>Castrol</span><span>Caterpillar</span><span>Chevron</span><span>Crane</span><span>Cummins</span><span>Detroit Diesel</span><span>Dixon</span><span>Eaton</span><span>Emerson</span><span>Endress+Hauser</span><span>Enerpac</span><span>Flowserve</span><span>Fluke</span><span>Forum Energy Technologies</span><span>FW Murphy</span><span>Gates</span><span>GD Energy Products</span><span>Grant Prideco</span><span>HMH Hydril</span><span>Honeywell</span><span>Hunting</span><span>HYTORC</span><span>Ingersoll Rand</span><span>INNIO Waukesha</span><span>Jet-Lube</span><span>Kendex</span><span>Kimray</span><span>Kito Crosby</span><span>Klüber</span><span>Koehler</span><span>LAUDA</span><span>Liquid O-Ring</span><span>Lubriplate</span><span>Lufkin</span><span>MacDermid</span><span>Megger</span><span>Mercer Valve</span><span>Metrix</span><span>Metrohm</span><span>Mettler Toledo</span><span>Mobil</span><span>Norbar</span><span>NOV</span><span>NSL</span><span>Oteco</span><span>Parker</span><span>Protego</span><span>Rotork</span><span>Schneider Electric</span><span>Sealweld</span><span>Shell</span><span>Siemens</span><span>SKF</span><span>Solar Turbines</span><span>SPM Oil &amp; Gas</span><span>Swagelok</span><span>TechnipFMC</span><span>Tenaris</span><span>Thermo Fisher Scientific</span><span>Twin Disc</span><span>Vallourec</span><span>Velan</span><span>VICI Valco</span><span>Victaulic</span><span>Viking Pump</span><span>Weatherford</span><span>WEG</span><span>WIKA</span><span>Yokogawa</span><span>YP Racing</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="parts" aria-labelledby="parts-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="parts-h" class="disp">Parts for every machine on site</h2><p>From the gauge on a separator to the bearings in a mud pump. Pick a part to see the brands behind it.</p></div>
+      <div class="field">
+        <div class="field__bg"><img src="img/crowd.webp" srcset="img/crowd-800.webp 800w, img/crowd.webp 1600w" sizes="100vw" width="1600" height="900" alt="A worker in a hard hat checking a sheet beside shelved equipment" loading="lazy" data-source="library" data-subject="worker with a parts list"></div>
+        <a class="tile" href="brands.html#instruments" style="left:0%;top:6%"><img src="img/p-gauge.webp" width="640" height="960" alt="Pressure gauges on a pipe manifold" data-source="library" data-subject="pressure gauges"><span>Pressure gauges</span></a>
+        <a class="tile" href="brands.html#instruments" style="left:15%;top:30%"><img src="img/p-motor.webp" width="640" height="960" alt="A grey industrial electric motor" data-source="library" data-subject="electric motor"><span>Electric motors</span></a>
+        <a class="tile" href="brands.html#rig" style="left:0%;top:53%"><img src="img/p-pump.webp" width="640" height="427" alt="Blue centrifugal pumps with electric motors in a pump room" data-source="library" data-subject="centrifugal pumps"><span>Centrifugal pumps</span></a>
+        <a class="tile" href="brands.html#compression" style="left:16%;top:75%"><img src="img/p-engine.webp" width="640" height="492" alt="A modern engine block with its intake and accessories" data-source="library" data-subject="engine"><span>Engine parts</span></a>
+        <a class="tile tile--on" href="brands.html#tubulars" style="left:44%;top:62%"><img src="img/p-tubing.webp" width="640" height="853" alt="The open ends of stacked steel tubing" data-source="library" data-subject="steel tubing"><span>Tubing and line pipe</span></a>
+        <a class="tile" href="brands.html#rig" style="left:72%;top:3%"><img src="img/p-bearing.webp" width="640" height="427" alt="A tapered roller bearing close up" data-source="library" data-subject="bearing"><span>Bearings</span></a>
+        <a class="tile" href="brands.html#tools" style="left:87%;top:26%"><img src="img/p-bolts.webp" width="640" height="419" alt="Steel bolts and nuts on a dark surface" data-source="library" data-subject="bolts and nuts"><span>Studs and nuts</span></a>
+        <a class="tile" href="brands.html#tools" style="left:72%;top:49%"><img src="img/p-torque.webp" width="640" height="960" alt="A chrome socket for a torque wrench on a dark surface" data-source="library" data-subject="socket wrench"><span>Sockets and torque tools</span></a>
+        <a class="tile" href="brands.html#tools" style="left:87%;top:72%"><img src="img/p-machined.webp" width="640" height="360" alt="Two machined metal parts on an engineering drawing" data-source="library" data-subject="machined parts"><span>Machined spares</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="supply" aria-labelledby="supply-h">
+    <div class="wrap">
+      <div class="section-head"><p class="mono">What we supply</p><h2 id="supply-h" class="disp">Product lines and services</h2></div>
+      <div class="ix">
+      <div class="ix__list" role="tablist" aria-label="Product lines and services">
+        <div class="ix__group"><p class="mono">Product lines</p><button class="ix__tab" type="button" role="tab" id="tab-rig" aria-controls="ix-rig" aria-selected="true" tabindex="0">Rig equipment</button><button class="ix__tab" type="button" role="tab" id="tab-pressure" aria-controls="ix-pressure" aria-selected="false" tabindex="-1">Valves and pressure control</button><button class="ix__tab" type="button" role="tab" id="tab-compression" aria-controls="ix-compression" aria-selected="false" tabindex="-1">Compression and power</button><button class="ix__tab" type="button" role="tab" id="tab-instruments" aria-controls="ix-instruments" aria-selected="false" tabindex="-1">Instruments and electrical</button><button class="ix__tab" type="button" role="tab" id="tab-lubricants" aria-controls="ix-lubricants" aria-selected="false" tabindex="-1">Lubricants and compounds</button><button class="ix__tab" type="button" role="tab" id="tab-tubulars" aria-controls="ix-tubulars" aria-selected="false" tabindex="-1">Tubulars</button><button class="ix__tab" type="button" role="tab" id="tab-tools" aria-controls="ix-tools" aria-selected="false" tabindex="-1">Tools and hose</button><button class="ix__tab" type="button" role="tab" id="tab-lab" aria-controls="ix-lab" aria-selected="false" tabindex="-1">Lab and testing</button></div>
+        <div class="ix__group"><p class="mono">Services</p><button class="ix__tab" type="button" role="tab" id="tab-sourcing" aria-controls="ix-sourcing" aria-selected="false" tabindex="-1">Parts sourcing</button><button class="ix__tab" type="button" role="tab" id="tab-quotes" aria-controls="ix-quotes" aria-selected="false" tabindex="-1">Quotes you can compare</button><button class="ix__tab" type="button" role="tab" id="tab-shipping" aria-controls="ix-shipping" aria-selected="false" tabindex="-1">Shipping and paperwork</button></div>
+      </div>
+<div class="ix__panel is-on" role="tabpanel" id="ix-rig" aria-labelledby="tab-rig"><img src="img/rig.webp" width="1200" height="800" alt="A drilling rig at sunset with a service truck at its base" loading="lazy" data-source="library" data-subject="drilling rig"><div class="ix__body"><h3>Drilling rig equipment and pumps</h3><p class="tag">Mud pumps, top drives and the parts that keep a rig turning.</p><p>Mud pump parts, top drive and drawworks spares, engines and pumps for land and offshore rigs. We source them from makers’ channels and our vendor network.</p><ul><li><a class="link" href="brands/forum.html">Forum Energy Technologies</a></li><li><a class="link" href="brands/gardner-denver.html">GD Energy Products (Gardner Denver)</a></li><li><a class="link" href="brands/lufkin.html">Lufkin</a></li><li><a class="link" href="brands/nov.html">NOV</a></li><li><a class="link" href="brands/oteco.html">Oteco</a></li><li><a class="link" href="brands/skf.html">SKF</a></li><li><a class="link" href="brands.html#rig">See the brands</a></li></ul><div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote</a></div></div></div>
+<div class="ix__panel" role="tabpanel" id="ix-pressure" aria-labelledby="tab-pressure"><img src="img/p-valve.webp" width="640" height="964" alt="A gate valve with a red handwheel on a steel pipeline" loading="lazy" data-source="library" data-subject="gate valve"><div class="ix__body"><h3>Wellhead and pressure control equipment</h3><p class="tag">Valves, chokes, regulators and wellhead parts.</p><p>Gate valves, chokes, wellhead parts, regulators, control valves and relief devices. We source them from makers’ channels and our vendor network.</p><ul><li><a class="link" href="brands/baker-hughes.html">Baker Hughes</a></li><li><a class="link" href="brands/cameron.html">Cameron</a></li><li><a class="link" href="brands/crane.html">Crane</a></li><li><a class="link" href="brands/flowserve.html">Flowserve</a></li><li><a class="link" href="brands/hydril.html">HMH Hydril (Hydril Pressure Control)</a></li><li><a class="link" href="brands/kimray.html">Kimray</a></li><li><a class="link" href="brands.html#pressure">See the brands</a></li></ul><div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote</a></div></div></div>
+<div class="ix__panel" role="tabpanel" id="ix-compression" aria-labelledby="tab-compression"><img src="img/p-compressor.webp" width="640" height="427" alt="A blue industrial compressor with gauges" loading="lazy" data-source="library" data-subject="compressor"><div class="ix__body"><h3>Compressor and engine parts</h3><p class="tag">Compressor and engine parts for the station and the rig.</p><p>Compressor and engine parts, turbine spares and generator components. We source them from makers’ channels and our vendor network.</p><ul><li><a class="link" href="brands/allison-transmission.html">Allison Transmission</a></li><li><a class="link" href="brands/altronic.html">Altronic</a></li><li><a class="link" href="brands/ariel.html">Ariel</a></li><li><a class="link" href="brands/atlas-copco.html">Atlas Copco</a></li><li><a class="link" href="brands/caterpillar.html">Caterpillar</a></li><li><a class="link" href="brands/cummins.html">Cummins</a></li><li><a class="link" href="brands.html#compression">See the brands</a></li></ul><div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote</a></div></div></div>
+<div class="ix__panel" role="tabpanel" id="ix-instruments" aria-labelledby="tab-instruments"><img src="img/p-panel.webp" width="640" height="427" alt="An industrial electrical control panel with breakers and wiring" loading="lazy" data-source="library" data-subject="control panel"><div class="ix__body"><h3>Instrument and electrical parts</h3><p class="tag">Transmitters, PLCs, drives and test gear.</p><p>Transmitters, PLCs, drives, vibration monitoring and electrical test equipment. We source them from makers’ channels and our vendor network.</p><ul><li><a class="link" href="brands/abb.html">ABB</a></li><li><a class="link" href="brands/baldor.html">ABB Baldor-Reliance (Baldor)</a></li><li><a class="link" href="brands/allen-bradley.html">Allen-Bradley</a></li><li><a class="link" href="brands/ametek.html">AMETEK</a></li><li><a class="link" href="brands/bently-nevada.html">Bently Nevada</a></li><li><a class="link" href="brands/eaton.html">Eaton</a></li><li><a class="link" href="brands.html#instruments">See the brands</a></li></ul><div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote</a></div></div></div>
+<div class="ix__panel" role="tabpanel" id="ix-lubricants" aria-labelledby="tab-lubricants"><img src="img/p-lube.webp" width="640" height="480" alt="Stacked blue and grey steel oil drums" loading="lazy" data-source="library" data-subject="oil drums"><div class="ix__body"><h3>Oilfield lubricants and compounds</h3><p class="tag">For the rig floor, the shop and the compressor station.</p><p>Thread compounds, greases, motor and gear oils, corrosion inhibitors and specialty chemicals. We source them from makers’ channels and our vendor network.</p><ul><li><a class="link" href="brands/bestolife.html">Bestolife</a></li><li><a class="link" href="brands/castrol.html">Castrol</a></li><li><a class="link" href="brands/chevron.html">Chevron</a></li><li><a class="link" href="brands/jet-lube.html">Jet-Lube</a></li><li><a class="link" href="brands/kendex.html">Kendex</a></li><li><a class="link" href="brands/kluber.html">Klüber</a></li><li><a class="link" href="brands.html#lubricants">See the brands</a></li></ul><div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote</a></div></div></div>
+<div class="ix__panel" role="tabpanel" id="ix-tubulars" aria-labelledby="tab-tubulars"><img src="img/p-drillpipe.webp" width="640" height="480" alt="Threaded ends of drill pipe stacked on a rack" loading="lazy" data-source="library" data-subject="drill pipe threads"><div class="ix__body"><h3>Oilfield tubulars and accessories</h3><p class="tag">Casing, tubing and drill pipe from API-certified mills.</p><p>Casing, tubing, drill pipe, premium connections and thread protection. We source them from makers’ channels and our vendor network.</p><ul><li><a class="link" href="brands/grant-prideco.html">Grant Prideco</a></li><li><a class="link" href="brands/hunting.html">Hunting</a></li><li><a class="link" href="brands/tenaris.html">Tenaris</a></li><li><a class="link" href="brands/vallourec.html">Vallourec</a></li><li><a class="link" href="brands.html#tubulars">See the brands</a></li></ul><div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote</a></div></div></div>
+<div class="ix__panel" role="tabpanel" id="ix-tools" aria-labelledby="tab-tools"><img src="img/p-hose.webp" width="640" height="480" alt="Hydraulic hoses and fittings on yellow heavy equipment" loading="lazy" data-source="library" data-subject="hydraulic hoses"><div class="ix__body"><h3>Tools, hose and hydraulic equipment</h3><p class="tag">Hydraulic tools, hose, fittings and rigging hardware.</p><p>Hydraulic cylinders and torque tools, hose couplings, fittings and machine tooling. We source them from makers’ channels and our vendor network.</p><ul><li><a class="link" href="brands/accusize.html">Accusize</a></li><li><a class="link" href="brands/dixon.html">Dixon</a></li><li><a class="link" href="brands/enerpac.html">Enerpac</a></li><li><a class="link" href="brands/gates.html">Gates</a></li><li><a class="link" href="brands/hytorc.html">HYTORC</a></li><li><a class="link" href="brands/ingersoll-rand.html">Ingersoll Rand</a></li><li><a class="link" href="brands.html#tools">See the brands</a></li></ul><div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote</a></div></div></div>
+<div class="ix__panel" role="tabpanel" id="ix-lab" aria-labelledby="tab-lab"><img src="img/p-lab.webp" width="640" height="960" alt="A laboratory bench with test instruments and glassware" loading="lazy" data-source="library" data-subject="lab bench"><div class="ix__body"><h3>Laboratory and testing equipment</h3><p class="tag">Petroleum test instruments and lab supplies.</p><p>Petroleum test instruments, chromatography parts, circulators and lab consumables. We source them from makers’ channels and our vendor network.</p><ul><li><a class="link" href="brands/agilent.html">Agilent</a></li><li><a class="link" href="brands/anton-paar.html">Anton Paar</a></li><li><a class="link" href="brands/koehler.html">Koehler</a></li><li><a class="link" href="brands/lauda.html">LAUDA</a></li><li><a class="link" href="brands/metrohm.html">Metrohm</a></li><li><a class="link" href="brands/mettler-toledo.html">Mettler Toledo</a></li><li><a class="link" href="brands.html#lab">See the brands</a></li></ul><div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote</a></div></div></div>
+<div class="ix__panel" role="tabpanel" id="ix-sourcing" aria-labelledby="tab-sourcing"><img src="img/step-1.webp" width="900" height="1349" alt="Hands holding a laptop with a chart on a plant floor" loading="lazy" data-source="library" data-subject="parts list on a laptop"><div class="ix__body"><h3>Parts sourcing</h3><p class="tag">Any brand, listed or not.</p><p>Send part numbers, descriptions or a nameplate photo. We search makers’ channels and our vendor network and come back with what is available.</p><div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote</a></div></div></div>
+<div class="ix__panel" role="tabpanel" id="ix-quotes" aria-labelledby="tab-quotes"><img src="img/step-2.webp" width="900" height="600" alt="An engineer in hi-vis and a colleague going over parts drawings at a table" loading="lazy" data-source="library" data-subject="reviewing a quote"><div class="ix__body"><h3>Quotes you can compare</h3><p class="tag">Price, lead time and origin, line by line.</p><p>Each quote lists the price, lead time and origin of every line, so you can set it against your other bids before you order.</p><div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote</a></div></div></div>
+<div class="ix__panel" role="tabpanel" id="ix-shipping" aria-labelledby="tab-shipping"><img src="img/step-3.webp" width="900" height="758" alt="A forklift unloading a crate of parts from a truck at a yard" loading="lazy" data-source="library" data-subject="parts delivery"><div class="ix__body"><h3>Shipping and paperwork</h3><p class="tag">To your yard, rig or port.</p><p>Approved orders ship with their certificates and paperwork to sites in the United States and abroad.</p><div class="btn-row"><a class="btn btn--primary" href="#quote">Request a quote</a></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="why" aria-labelledby="why-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-4 stack-4">
+          <p class="mono">What you get</p>
+          <h2 id="why-h" class="disp">What changes with one supplier</h2>
+        </div>
+        <div class="span-8 start-5 why">
+          <article class="why__item"><span class="mono">01</span><h3>One request</h3><p>Mix brands and product lines in a single list. One quote and one order to manage.</p></article>
+          <article class="why__item"><span class="mono">02</span><h3>Any brand</h3><p>The brands on this site are the ones buyers ask for most. We source beyond them.</p></article>
+          <article class="why__item"><span class="mono">03</span><h3>Checked lines</h3><p>Every quote states price, lead time and origin. Orders ship with their certificates and paperwork.</p></article>
+          <article class="why__item"><span class="mono">04</span><h3>Worldwide delivery</h3><p>From the maker to your yard, rig or port, in the United States and abroad.</p></article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reach" aria-labelledby="reach-h">
+    <div class="wrap">
+      <div class="reach">
+        <div class="reach__globe" data-globe role="img" aria-label="A dotted globe of the continents, turning slowly"></div>
+        <div class="reach__text stack-4">
+          <p class="mono">Since 2016</p>
+          <h2 id="reach-h" class="disp">Sourced worldwide. Shipped to your site.</h2>
+          <p>Operators and contractors in the United States and abroad send us their lists. We buy from makers and distributors around the world and ship to wherever the work is.</p>
+          <a class="btn btn--primary" href="#quote">Send us your list</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="brands" aria-labelledby="brands-h">
+    <div class="wrap">
+      <div class="section-head"><p class="mono">Brands</p><h2 id="brands-h" class="disp">Equipment and parts brands we source</h2><p>A few of the makers we buy from. ASMATEK sources any brand, including ones not named here: send the part number.</p></div>
+      <p class="wall"><a href="brands/abb.html">ABB</a> <a href="brands/baldor.html">ABB Baldor-Reliance (Baldor)</a> <a href="brands/accusize.html">Accusize</a> <a href="brands/agilent.html">Agilent</a> <a href="brands/allen-bradley.html">Allen-Bradley</a> <a href="brands/allison-transmission.html">Allison Transmission</a> <a href="brands/altronic.html">Altronic</a> <a href="brands/ametek.html">AMETEK</a> <a href="brands/anton-paar.html">Anton Paar</a> <a href="brands/ariel.html">Ariel</a> <a href="brands/atlas-copco.html">Atlas Copco</a> <a href="brands/baker-hughes.html">Baker Hughes</a> <a href="brands/bently-nevada.html">Bently Nevada</a> <a href="brands/bestolife.html">Bestolife</a> <a href="brands/cameron.html">Cameron</a> <a href="brands/castrol.html">Castrol</a> <a href="brands/caterpillar.html">Caterpillar</a> <a href="brands/chevron.html">Chevron</a> <a href="brands/crane.html">Crane</a> <a href="brands/cummins.html">Cummins</a> <a href="brands/detroit-diesel.html">Detroit Diesel</a> <a href="brands/dixon.html">Dixon</a> <a href="brands/eaton.html">Eaton</a> <a href="brands/emerson.html">Emerson</a> <a href="brands/endress-hauser.html">Endress+Hauser</a> <a href="brands/enerpac.html">Enerpac</a> <a href="brands/flowserve.html">Flowserve</a> <a href="brands/fluke.html">Fluke</a> <a href="brands/forum.html">Forum Energy Technologies</a> <a href="brands/fw-murphy.html">FW Murphy</a> <a href="brands/gates.html">Gates</a> <a href="brands/gardner-denver.html">GD Energy Products (Gardner Denver)</a> <a href="brands/grant-prideco.html">Grant Prideco</a> <a href="brands/hydril.html">HMH Hydril (Hydril Pressure Control)</a> <a href="brands/honeywell.html">Honeywell</a> <a href="brands/hunting.html">Hunting</a> <a href="brands/hytorc.html">HYTORC</a> <a href="brands/ingersoll-rand.html">Ingersoll Rand</a> <a href="brands/waukesha.html">INNIO Waukesha (GE Waukesha)</a> <a href="brands/jet-lube.html">Jet-Lube</a> <a href="brands/kendex.html">Kendex</a> <a href="brands/kimray.html">Kimray</a> <a href="brands/crosby.html">Kito Crosby (The Crosby Group)</a> <a href="brands/kluber.html">Klüber</a> <a href="brands/koehler.html">Koehler</a> <a href="brands/lauda.html">LAUDA</a> <a href="brands/liquid-o-ring.html">Liquid O-Ring</a> <a href="brands/lubriplate.html">Lubriplate</a> <a href="brands/lufkin.html">Lufkin</a> <a href="brands/macdermid.html">MacDermid</a> <a href="brands/megger.html">Megger</a> <a href="brands/mercer-valve.html">Mercer Valve</a> <a href="brands/metrix.html">Metrix</a> <a href="brands/metrohm.html">Metrohm</a> <a href="brands/mettler-toledo.html">Mettler Toledo</a> <a href="brands/mobil.html">Mobil</a> <a href="brands/norbar.html">Norbar</a> <a href="brands/nov.html">NOV</a> <a href="brands/nsl.html">NSL</a> <a href="brands/oteco.html">Oteco</a> <a href="brands/parker.html">Parker</a> <a href="brands/protego.html">Protego</a> <a href="brands/rotork.html">Rotork</a> <a href="brands/schneider-electric.html">Schneider Electric</a> <a href="brands/sealweld.html">Sealweld</a> <a href="brands/shell.html">Shell</a> <a href="brands/siemens.html">Siemens</a> <a href="brands/skf.html">SKF</a> <a href="brands/solar.html">Solar Turbines</a> <a href="brands/spm.html">SPM Oil &amp; Gas (Weir SPM)</a> <a href="brands/swagelok.html">Swagelok</a> <a href="brands/technipfmc.html">TechnipFMC</a> <a href="brands/tenaris.html">Tenaris</a> <a href="brands/thermo-fisher.html">Thermo Fisher Scientific</a> <a href="brands/twin-disc.html">Twin Disc</a> <a href="brands/vallourec.html">Vallourec</a> <a href="brands/velan.html">Velan</a> <a href="brands/vici-valco.html">VICI Valco</a> <a href="brands/victaulic.html">Victaulic</a> <a href="brands/viking-pump.html">Viking Pump</a> <a href="brands/weatherford.html">Weatherford</a> <a href="brands/weg.html">WEG</a> <a href="brands/wika.html">WIKA</a> <a href="brands/yokogawa.html">Yokogawa</a> <a href="brands/yp-racing.html">YP Racing</a></p>
+    </div>
+  </section>
+
+  <section class="section" id="questions" aria-labelledby="questions-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-4">
+          <p class="mono">Questions</p>
+          <h2 id="questions-h" class="disp">Questions buyers ask</h2>
+          <p>Anything else about a part or an order goes in the quote form.</p>
+          <a class="link" href="#quote">Ask in the quote form</a>
+        </div>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3>Is ASMATEK an authorized parts distributor?</h3><p>For Kendex, yes. Every other brand we source through makers' channels and our vendor network, and we are not affiliated with those makers.</p></div>
+          <div class="faq__item"><h3>What does a parts quote need?</h3><p>The brand, the part number or a description, the quantity and the delivery address. A nameplate photo or drawing speeds it up.</p></div>
+          <div class="faq__item"><h3>Is an equipment brand missing from the list?</h3><p>We source any brand, not only the ones named here. Send the part number and we find it.</p></div>
+          <div class="faq__item"><h3>Where do you ship parts?</h3><p>To operators and contractors in the United States and abroad.</p></div>
+          <div class="faq__item"><h3>Are your oilfield tubulars API certified?</h3><p>Yes. Casing, tubing and drill pipe come from API-certified mills around the world.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="quote" aria-labelledby="quote-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-4">
+          <p class="mono">Request a quote</p>
+          <h2 id="quote-h" class="disp">Send us the parts list</h2>
+          <p>Paste your part list or describe the equipment. One request can mix brands and product lines.</p>
+          <div class="frame frame--photo"><img class="frame__img" src="img/quote.webp" width="1200" height="857" alt="Warehouse shelves stacked with boxed parts" loading="lazy" data-source="library" data-subject="parts warehouse"></div>
+        </div>
+        <div class="span-6 start-7">
+<form class="form" action="https://formspree.io/f/mwppdzrn" method="post" data-endpoint="https://formspree.io/f/mwppdzrn" data-sent="Your quote request is in. We reply with prices and lead times." data-failed="Not sent: the connection failed. Your words are still here; try again, or email sales@asma-tek.com." novalidate>
+            <input type="hidden" name="_subject" value="Quote request from asma-tek.com">
+            <div class="hp" aria-hidden="true"><label for="f-website">Website</label><input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+            <div class="field"><label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="f-name-err">
+              <p class="field__error" id="f-name-err" hidden>Write the name we should reply to.</p></div>
+            <div class="field"><label for="f-email">Work email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-err">
+              <p class="field__error" id="f-email-err" hidden>Write an email address with an @, like name@company.com.</p></div>
+            <div class="field"><label for="f-brand">Brand</label>
+              <input id="f-brand" name="brand" type="text" autocomplete="off" list="brand-list" value="" required aria-describedby="f-brand-err">
+              <p class="field__error" id="f-brand-err" hidden>Write the brand, or "mixed" for a list of several.</p></div>
+            <div class="field"><label for="f-parts">Part numbers and quantities</label>
+              <textarea id="f-parts" name="parts" rows="3" required aria-describedby="f-parts-err"></textarea>
+              <p class="field__error" id="f-parts-err" hidden>Write at least one part number or description and a quantity.</p></div>
+            <div class="field"><label for="f-ship">Ship to</label>
+              <input id="f-ship" name="ship" type="text" autocomplete="country-name" required aria-describedby="f-ship-err">
+              <p class="field__error" id="f-ship-err" hidden>Write the city and country the parts go to.</p></div>
+            <datalist id="brand-list"><option value="ABB"><option value="ABB Baldor-Reliance"><option value="Baldor"><option value="Accusize"><option value="Agilent"><option value="Allen-Bradley"><option value="Allison Transmission"><option value="Altronic"><option value="AMETEK"><option value="Anton Paar"><option value="Ariel"><option value="Atlas Copco"><option value="Baker Hughes"><option value="Bently Nevada"><option value="Bestolife"><option value="Cameron"><option value="Castrol"><option value="Caterpillar"><option value="Chevron"><option value="Crane"><option value="Cummins"><option value="Detroit Diesel"><option value="Dixon"><option value="Eaton"><option value="Emerson"><option value="Endress+Hauser"><option value="Enerpac"><option value="Flowserve"><option value="Fluke"><option value="Forum Energy Technologies"><option value="FW Murphy"><option value="Gates"><option value="GD Energy Products"><option value="Gardner Denver"><option value="Grant Prideco"><option value="HMH Hydril"><option value="Hydril Pressure Control"><option value="Honeywell"><option value="Hunting"><option value="HYTORC"><option value="Ingersoll Rand"><option value="INNIO Waukesha"><option value="GE Waukesha"><option value="Jet-Lube"><option value="Kendex"><option value="Kimray"><option value="Kito Crosby"><option value="The Crosby Group"><option value="Klüber"><option value="Koehler"><option value="LAUDA"><option value="Liquid O-Ring"><option value="Lubriplate"><option value="Lufkin"><option value="MacDermid"><option value="Megger"><option value="Mercer Valve"><option value="Metrix"><option value="Metrohm"><option value="Mettler Toledo"><option value="Mobil"><option value="Norbar"><option value="NOV"><option value="NSL"><option value="Oteco"><option value="Parker"><option value="Protego"><option value="Rotork"><option value="Schneider Electric"><option value="Sealweld"><option value="Shell"><option value="Siemens"><option value="SKF"><option value="Solar Turbines"><option value="SPM Oil &amp; Gas"><option value="Weir SPM"><option value="Swagelok"><option value="TechnipFMC"><option value="Tenaris"><option value="Thermo Fisher Scientific"><option value="Twin Disc"><option value="Vallourec"><option value="Velan"><option value="VICI Valco"><option value="Victaulic"><option value="Viking Pump"><option value="Weatherford"><option value="WEG"><option value="WIKA"><option value="Yokogawa"><option value="YP Racing"></datalist>
+            <div class="btn-row"><button class="btn btn--primary" type="submit">Request a quote</button></div>
+            <p class="form__status" role="status" data-form-status></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Send us the part number</h2>
+        <p>On time. In time. Every time.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="#quote">Request a quote<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2090.7 295.9" aria-hidden="true" class="logo"><g fill="currentColor"><g transform="translate(-240.49,511.50) scale(0.04354,-0.04354)"><path d="M9236 10627 c-225 -617 -411 -1125 -415 -1129 -3 -4 -190 499 -415 1118 -226 618 -413 1121 -417 1117 -9 -9 -1629 -4456 -1637 -4490 l-4 -23 2471 0 c1359 0 2471 4 2471 8 0 4 -65 185 -144 402 -79 217 -448 1232 -821 2255 -372 1023 -678 1861 -679 1862 -1 1 -185 -503 -410 -1120z m553 -787 l131 -365 -317 -870 -318 -870 -272 -3 c-150 -1 -273 1 -273 5 0 25 905 2491 910 2481 4 -7 66 -177 139 -378z m-1519 -369 l273 -750 -180 -493 -181 -493 -546 -3 c-433 -2 -546 0 -546 10 0 19 894 2478 901 2478 3 0 128 -337 279 -749z m2104 -1238 c92 -255 170 -472 173 -483 5 -20 0 -20 -352 -20 -281 0 -356 3 -353 13 73 212 354 965 358 960 4 -5 82 -216 174 -470z"/><path d="M6061 6448 c-125 -336 -542 -1491 -538 -1494 2 -2 1487 -3 3299 -2 l3296 3 -234 645 c-128 355 -252 696 -275 758 l-41 112 -274 0 c-151 0 -274 -3 -274 -6 0 -5 231 -646 267 -741 4 -10 -109 -13 -545 -13 -514 0 -550 1 -557 18 -4 9 -60 165 -126 345 -65 180 -126 344 -134 363 l-14 34 -270 0 c-210 0 -271 -3 -271 -12 0 -7 60 -177 133 -378 l133 -365 -814 -3 c-449 -1 -817 -1 -818 1 -2 1 58 169 131 372 74 203 135 373 135 377 0 4 -123 8 -274 8 l-273 0 -138 -380 -138 -380 -549 0 c-301 0 -548 3 -548 6 0 5 231 646 267 742 4 9 -54 12 -271 12 l-276 0 -9 -22z"/></g><g transform="translate(340.74,380.91) scale(0.1,-0.1)"><path d="M3570 3063 c-368 -26 -579 -86 -700 -199 -161 -151 -171 -456 -19 -604 133 -129 307 -169 864 -200 295 -16 381 -28 446 -61 73 -37 75 -135 4 -179 -77 -48 -150 -55 -580 -55 -347 0 -761 15 -832 31 -22 4 -23 2 -23 -71 0 -62 3 -75 16 -75 9 0 107 -9 217 -20 798 -78 1408 -41 1679 102 170 90 259 274 229 475 -32 218 -192 324 -556 368 -66 8 -239 22 -385 30 -318 19 -412 30 -466 56 -48 23 -70 63 -60 111 20 101 139 128 566 128 230 0 363 -6 663 -26 l97 -7 0 72 c0 39 -3 71 -7 71 -5 0 -87 9 -183 20 -309 34 -743 49 -970 33z"/><path d="M640 2413 c-222 -351 -428 -675 -457 -720 l-53 -83 99 0 99 0 107 170 107 170 526 0 527 0 110 -170 110 -169 402 -1 402 0 -269 408 c-148 224 -361 547 -473 717 l-205 310 -314 3 -314 2 -404 -637z m638 16 c111 -168 202 -308 202 -312 0 -4 -187 -7 -415 -7 -228 0 -415 2 -415 5 0 3 91 150 202 326 155 245 204 317 213 307 6 -7 102 -151 213 -319z"/><path d="M5160 2330 l0 -720 90 0 90 0 0 562 c0 449 3 560 13 550 6 -7 185 -259 397 -560 l386 -547 210 -3 210 -2 379 550 c208 303 382 553 387 556 4 3 8 -245 8 -550 l0 -556 365 0 365 0 0 720 0 720 -367 0 -368 -1 -338 -489 c-186 -270 -342 -488 -346 -486 -4 3 -160 223 -346 490 l-339 486 -398 0 -398 0 0 -720z"/><path d="M8740 2413 c-222 -351 -428 -675 -457 -720 l-53 -83 99 0 99 0 107 170 107 170 526 0 527 0 110 -170 110 -169 402 -1 402 0 -269 408 c-148 224 -361 547 -473 717 l-205 310 -314 3 -314 2 -404 -637z m638 16 c111 -168 202 -308 202 -312 0 -4 -187 -7 -415 -7 -228 0 -415 2 -415 5 0 3 91 150 202 326 155 245 204 317 213 307 6 -7 102 -151 213 -319z"/><path d="M10520 2970 l0 -80 385 0 385 0 0 -640 0 -640 365 0 365 0 0 640 0 640 385 0 385 0 0 80 0 80 -1135 0 -1135 0 0 -80z"/><path d="M12990 2330 l0 -720 970 0 970 0 0 80 0 80 -605 0 -605 0 0 250 0 250 535 0 535 0 0 80 0 80 -535 0 -535 0 0 230 0 230 605 0 605 0 0 80 0 80 -970 0 -970 0 0 -720z"/><path d="M15200 2330 l0 -720 360 0 360 0 0 233 0 234 90 56 89 56 273 -289 273 -290 428 0 c235 0 427 2 427 5 0 2 -193 208 -430 456 -236 249 -427 455 -425 460 3 4 185 121 406 261 l401 253 -170 3 -170 2 -593 -375 -594 -376 -3 375 -2 376 -360 0 -360 0 0 -720z"/></g></g></svg><span class="sr-only">ASMATEK</span></a>
+          <p class="footer__lede">Oilfield equipment and parts procurement since 2016.</p>
+          <p><a class="link" href="mailto:sales@asma-tek.com">sales@asma-tek.com</a></p>
+        </div>
+        <div class="span-2 footer__col"><h3>Products</h3><ul><li><a href="brands.html#rig">Rig equipment</a></li><li><a href="brands.html#pressure">Valves and pressure control</a></li><li><a href="brands.html#compression">Compression and power</a></li><li><a href="brands.html#instruments">Instruments and electrical</a></li><li><a href="brands.html#lubricants">Lubricants and compounds</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Brands</h3><ul><li><a href="brands/nov.html">NOV</a></li><li><a href="brands/cameron.html">Cameron</a></li><li><a href="brands/caterpillar.html">Caterpillar</a></li><li><a href="brands/ariel.html">Ariel</a></li><li><a href="brands.html">All brands</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Company</h3><ul><li><a href="#supply">Supply</a></li><li><a href="#questions">Questions</a></li><li><a href="brands.html">Brands A to Z</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Legal</h3><ul><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 ASMATEK LLC. Product names and logos are trademarks of their owners.</span>
+        <div class="socials"></div>
+        <a class="credits" href="credits.html">Photographs from Unsplash</a>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="#quote">Request a quote</a>
+</nav>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module">
+{
+  document.documentElement.classList.add('js');
+  const clock = document.querySelector('[data-clock]');
+  const tick = () => { if (clock) clock.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); };
+  tick(); setInterval(tick, 20000);
+  const tabs = [...document.querySelectorAll('.ix__tab')];
+  const show = t => { for (const x of tabs) { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).classList.toggle('is-on', on); } };
+  tabs.forEach((t, i) => { t.addEventListener('click', () => show(t)); t.addEventListener('keydown', e => { const d = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : e.key === 'ArrowUp' || e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); const n = tabs[(i + d + tabs.length) % tabs.length]; show(n); n.focus(); } }); });
+  const hx = document.querySelector('.hx > .wrap');
+  if (hx && !CSS.supports('animation-timeline: scroll()') && matchMedia('(min-width: 1024px) and (prefers-reduced-motion: no-preference)').matches) {
+    const fade = () => { const t = Math.min(1, Math.max(0, (scrollY - innerHeight * .04) / (innerHeight * .54))); hx.style.setProperty('--hx-o', 1 - t); hx.style.setProperty('--hx-y', (-7 * t) + 'vh'); };
+    addEventListener('scroll', fade, { passive: true }); fade();
+  }
+  const globe = document.querySelector('[data-globe]');
+  if (globe) import('./assets/effects/fx.js').then(m => m.default.mount(globe, 'dotted-globe', { seed: 7, params: { arcs: 0 } })).catch(() => {});
+}
+</script>
+</body>
+</html>
